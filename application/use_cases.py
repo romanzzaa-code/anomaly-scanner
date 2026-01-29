@@ -3,7 +3,7 @@ from __future__ import annotations
 
 from typing import Dict, List
 
-from anomaly_scanner.domain import (
+from domain import (
     SymbolOrderBookSnapshot,
     NormalizationService,
     DomainError,

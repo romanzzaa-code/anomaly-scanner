@@ -5,7 +5,7 @@ from typing import List, Optional, Set
 
 import requests
 
-from anomaly_scanner.application import ISymbolProvider
+from application import ISymbolProvider
 
 
 class InfrastructureError(Exception):

@@ -6,8 +6,8 @@ from typing import Dict, List, Optional
 
 import requests
 
-from anomaly_scanner.application import IOrderBookProvider
-from anomaly_scanner.domain import (
+from application import IOrderBookProvider
+from domain import (
     OrderBookLevel,
     SymbolOrderBookSnapshot,
 )

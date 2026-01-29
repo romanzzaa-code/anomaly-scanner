@@ -4,7 +4,7 @@ from __future__ import annotations
 from abc import ABC, abstractmethod
 from typing import Dict, List
 
-from anomaly_scanner.domain import SymbolOrderBookSnapshot
+from domain import SymbolOrderBookSnapshot
 
 
 class ISymbolProvider(ABC):

@@ -1,7 +1,8 @@
 # anomaly_scanner/main.py
 from __future__ import annotations
 
-from anomaly_scanner import ScannerConfig, ScannerModule
+from infrastructure.config import ScannerConfig
+from interface_adapters.scanner_module import ScannerModule
 
 
 def main() -> None:

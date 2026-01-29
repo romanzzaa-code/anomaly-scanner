@@ -3,13 +3,13 @@ from __future__ import annotations
 
 import requests
 
-from anomaly_scanner.domain import NormalizationService
-from anomaly_scanner.application import (
+from domain import NormalizationService
+from application import (
     CalibrateAnomalyUseCase,
     AnomalyCalibrationParams,
     CalibrationResultDTO,
 )
-from anomaly_scanner.infrastructure import (
+from infrastructure import (
     ScannerConfig,
     BybitSymbolProvider,
     BybitOrderBookProvider,
